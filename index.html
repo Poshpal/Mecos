@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Fotografía y video para bodas, XV años, cumpleaños y eventos sociales y corporativos.">
+<link rel="icon" href="data:,">
+<title>Lumen Estudio — Fotografía y video para eventos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Manrope:wght@400;500;600;700;800&family=Marcellus&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#inicio"><span data-bind="brand">LUMEN</span><small data-bind="brandSub">Foto &amp; Film</small></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menú</button>
+    <nav class="nav-links" id="navLinks" aria-label="Principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#portafolio">Portafolio</a>
+      <a href="#paquetes">Paquetes</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#faq">Preguntas</a>
+    </nav>
+    <a class="btn btn-gold" href="#cotizar">Cotizar mi fecha</a>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-media"><img src="assets/hero.jpg" alt="Pareja recién casada abrazándose entre luces de bengala durante su boda" fetchpriority="high"></div>
+    <div class="wrap hero-in">
+      <span class="eyebrow">Fotografía y video para eventos</span>
+      <h1>Tu historia, contada <em>en luz.</em></h1>
+      <p class="hero-sub">Bodas, XV años, cumpleaños y celebraciones que merecen volver a vivirse. Capturamos los momentos que pasan en un segundo — y los convertimos en recuerdos para siempre.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-gold" href="#cotizar">Reservar mi fecha</a>
+        <a class="btn btn-ghost" href="#portafolio">Ver portafolio</a>
+      </div>
+      <div class="hero-bar">
+        <div><strong>Foto + video</strong><span>Un solo equipo, una misma mirada</span></div>
+        <div><strong>Entrega digital</strong><span>Galería privada lista para compartir</span></div>
+        <div><strong>Fecha apartada</strong><span>Contrato y anticipo claros, sin sorpresas</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+  <!-- SERVICIOS -->
+  <section id="servicios">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Servicios</span>
+        <h2>Cada celebración tiene <em>su propio ritmo</em></h2>
+        <p>Nos adaptamos al tuyo: cobertura discreta durante la ceremonia, energía total en la pista y ojo atento a los detalles que preparaste durante meses.</p>
+      </div>
+      <div class="services" id="services"></div>
+    </div>
+  </section>
+
+  <!-- FOTO / FILM -->
+  <section class="split-sec" id="foto-film">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Dos miradas, un recuerdo</span>
+        <h2>Foto que se enmarca, <em>film que se revive</em></h2>
+        <p>Contrata fotografía, video o ambos. Al trabajar como un solo equipo, nadie se cruza en la toma del otro y todo queda en el mismo estilo.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Fotografía o video">
+        <button role="tab" id="tab-foto" aria-selected="true" aria-controls="panel-split">Fotografía</button>
+        <button role="tab" id="tab-film" aria-selected="false" aria-controls="panel-split" tabindex="-1">Video</button>
+      </div>
+      <div class="split" id="panel-split" role="tabpanel" aria-labelledby="tab-foto"></div>
+    </div>
+  </section>
+
+  <!-- PORTAFOLIO -->
+  <section id="portafolio">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Portafolio</span>
+        <h2>Momentos que ya <em>son historia</em></h2>
+        <p>Una muestra del estilo: luz natural, emociones reales y nada de poses forzadas. Toca una imagen para verla en grande.</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filtrar portafolio"></div>
+      <div class="gallery" id="gallery"></div>
+    </div>
+  </section>
+
+  <!-- PAQUETES -->
+  <section class="packages-sec" id="paquetes">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Paquetes</span>
+        <h2>Elige cómo quieres <em>recordarlo</em></h2>
+        <p>Tres niveles de cobertura que se ajustan a tu evento. Todos incluyen galería digital privada y respaldo de tu material.</p>
+      </div>
+      <div class="packages" id="packages"></div>
+      <p class="pack-note">¿Tu evento es distinto? Armamos una propuesta a la medida: horas extra, segunda cámara, dron, álbum impreso o sesión previa.</p>
+    </div>
+  </section>
+
+  <!-- PROCESO -->
+  <section id="proceso">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Proceso</span>
+        <h2>De la primera llamada <em>a la entrega</em></h2>
+      </div>
+      <div class="steps" id="steps"></div>
+    </div>
+  </section>
+
+  <!-- COTIZACIÓN -->
+  <section class="quote-sec" id="cotizar">
+    <div class="wrap quote-grid">
+      <div class="quote-copy reveal">
+        <span class="eyebrow">Cotiza tu fecha</span>
+        <h2>Cuéntanos <em>qué celebras</em></h2>
+        <p>Completa el formulario y generaremos un mensaje listo para enviar. Te respondemos con disponibilidad y propuesta en menos de 24 horas hábiles.</p>
+        <div class="quote-contact">
+          <div><span>WhatsApp</span><strong data-bind="phone">+52 55 0000 0000</strong></div>
+          <div><span>Correo</span><strong data-bind="email">hola@tuestudio.mx</strong></div>
+          <div><span>Cobertura</span><strong data-bind="coverage">Tu ciudad y alrededores</strong></div>
+        </div>
+      </div>
+      <form id="quoteForm" novalidate>
+        <div class="field">
+          <label for="f-name">Tu nombre</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Ej. Ana Martínez" required>
+        </div>
+        <div class="field">
+          <label for="f-type">Tipo de evento</label>
+          <select id="f-type" name="type"></select>
+        </div>
+        <div class="field">
+          <label for="f-date">Fecha del evento</label>
+          <input id="f-date" name="date" type="date">
+        </div>
+        <div class="field">
+          <label for="f-city">Ciudad / lugar</label>
+          <input id="f-city" name="city" type="text" placeholder="Ej. Ciudad de México">
+        </div>
+        <div class="field full">
+          <label for="f-pack">Paquete de interés</label>
+          <select id="f-pack" name="pack"></select>
+        </div>
+        <div class="field full">
+          <label for="f-msg">Cuéntanos más</label>
+          <textarea id="f-msg" name="msg" placeholder="Horario aproximado, número de invitados, qué es lo más importante para ti…"></textarea>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-gold" type="submit">Generar mensaje</button>
+          <span class="form-hint" id="formHint">Sin compromiso: solo revisamos disponibilidad.</span>
+        </div>
+        <div class="summary" id="summary" aria-live="polite">
+          <h3>Tu mensaje está listo</h3>
+          <pre id="summaryText"></pre>
+          <div class="summary-actions">
+            <a class="btn btn-gold" id="waBtn" href="#" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+            <button class="btn btn-ghost" type="button" id="copyBtn">Copiar mensaje</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FAQ + IDENTIDAD -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Preguntas frecuentes</span>
+        <h2>Antes de <em>apartar tu fecha</em></h2>
+      </div>
+      <div class="faq" id="faqList"></div>
+
+      <div class="identity-spacer"></div>
+
+      <div class="identity reveal">
+        <span class="eyebrow">Propuesta de identidad</span>
+        <div class="identity-grid">
+          <div>
+            <h2 class="identity-title">Negro cálido, dorado champán <em>y vino profundo</em></h2>
+            <p class="identity-lead">Una paleta cinematográfica que funciona igual de bien en una boda elegante que en una fiesta de cumpleaños. La tipografía combina Marcellus para titulares, Cormorant Garamond en itálica para acentos y Manrope para lectura.</p>
+            <div class="swatches" aria-label="Paleta de colores propuesta">
+              <div class="swatch swatch-ink">Negro cálido<small>#171310</small></div>
+              <div class="swatch swatch-gold">Dorado champán<small>#C19A5B</small></div>
+              <div class="swatch swatch-paper">Marfil<small>#F4EFE7</small></div>
+              <div class="swatch swatch-wine">Vino profundo<small>#5C2E35</small></div>
+            </div>
+          </div>
+          <div class="type-spec">
+            <p class="spec-display">Marcellus<br>para titulares</p>
+            <p class="spec-accent">Cormorant itálica para acentos</p>
+            <p class="spec-body">Manrope para texto corrido: clara en pantalla, amable en móvil y con pesos suficientes para botones y precios.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="#inicio"><span data-bind="brand">LUMEN</span><small data-bind="brandSub">Foto &amp; Film</small></a>
+      <nav class="foot-links" aria-label="Pie de página">
+        <a href="#servicios">Servicios</a>
+        <a href="#portafolio">Portafolio</a>
+        <a href="#paquetes">Paquetes</a>
+        <a href="#cotizar">Cotizar</a>
+      </nav>
+      <div class="foot-note">
+        <span>© <span id="year"></span> <span data-bind="brandName">Lumen Estudio</span>. Fotografía y video para eventos.</span>
+        <span data-bind="coverage">Tu ciudad y alrededores</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Imagen ampliada">
+  <figure>
+    <img id="lbImg" src="assets/hero.jpg" alt="">
+    <figcaption id="lbCap"></figcaption>
+    <button class="lb-btn lb-close" id="lbClose" aria-label="Cerrar">✕</button>
+    <button class="lb-btn lb-prev" id="lbPrev" aria-label="Imagen anterior">‹</button>
+    <button class="lb-btn lb-next" id="lbNext" aria-label="Imagen siguiente">›</button>
+  </figure>
+</dialog>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
